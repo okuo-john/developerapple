@@ -1,0 +1,87 @@
+.main_container {
+    background-color: rgb(245, 245, 247);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+
+.icon {
+    margin-top: 30px;
+   
+}
+
+.new {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.new h1 {
+    font-size: 30px;
+    color:#1d1d1f;
+
+}
+
+.new span {
+    padding-bottom: 50px;
+}
+
+
+
+
+/* =========================
+   MOBILE RESPONSIVE DESIGN
+========================= */
+
+@media screen and (max-width: 767px){
+
+    .main_container{
+        padding: 20px;
+    }
+
+    .icon img{
+        width: 55px;
+        height: 55px;
+    }
+
+    .new h1{
+        font-size: 34px;
+
+        line-height: 1.2;
+
+        margin-bottom: 15px;
+    }
+
+    .new span{
+        font-size: 18px;
+
+        line-height: 1.6;
+
+        max-width: 100%;
+
+        padding-bottom: 40px;
+    }
+
+}
+
+
+/* =========================
+   TABLET RESPONSIVE DESIGN
+========================= */
+
+@media screen and (min-width: 768px) and (max-width: 1024px){
+
+    .new h1{
+        font-size: 45px;
+    }
+
+    .new span{
+        font-size: 20px;
+
+        max-width: 700px;
+    }
+
+}
